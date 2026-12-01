@@ -1,9 +1,59 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T13:20:44.050369+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T20:57:25.249856+09:00",
   "window_hours": 24,
-  "item_count": 0,
+  "item_count": 81,
   "model": "rule-based",
-  "bullets": [],
-  "top": []
+  "bullets": [
+    "‘사장님 전용 AI’ 무료로 이용하세요! (관련: AI, 지원제도)",
+    "화장품 수출 시장 동향·규제·평가 정보 AI 기반 플랫폼에서 한눈에 확인 (관련: AI, 지원제도)",
+    "AI와 금융이 서로의 성장동력이 되는 선순환 구조를 만들어 나가겠습니다 (관련: AI, 지원제도)"
+  ],
+  "top": [
+    {
+      "title": "‘사장님 전용 AI’ 무료로 이용하세요!",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290567",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "화장품 수출 시장 동향·규제·평가 정보 AI 기반 플랫폼에서 한눈에 확인",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290555",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "AI와 금융이 서로의 성장동력이 되는 선순환 구조를 만들어 나가겠습니다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290556",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "미래 의료환경 대비, 의료 AI·의료데이터 활용 성과 공유 및 활성화 위한 협력 방안 논의",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290506",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "일하는 사람의 내일을 위한 새로운 해법, 국민과 함께 찾는다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290549",
+      "score": 28,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    }
+  ]
 }
