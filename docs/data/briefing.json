@@ -1,54 +1,55 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T20:57:25.249856+09:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T03:19:49.597864+09:00",
   "window_hours": 24,
-  "item_count": 81,
+  "item_count": 64,
   "model": "rule-based",
   "bullets": [
-    "‘사장님 전용 AI’ 무료로 이용하세요! (관련: AI, 지원제도)",
-    "화장품 수출 시장 동향·규제·평가 정보 AI 기반 플랫폼에서 한눈에 확인 (관련: AI, 지원제도)",
-    "AI와 금융이 서로의 성장동력이 되는 선순환 구조를 만들어 나가겠습니다 (관련: AI, 지원제도)"
+    "글로벌 시장을 주도하는 ‘전기차 선도국’ 도약 추진 (관련: 이차전지, AI, 지원제도)",
+    "“공개 소프트웨어로 여는, 행동하는 인공지능” 「2026 공개 소프트웨어 축제」 개최 (관련: AI, 소부장)",
+    "식약처, 의약품 AI 심사 보조시스템 ‘심비’ 첫 가동 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "‘사장님 전용 AI’ 무료로 이용하세요!",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290567",
-      "score": 33,
+      "title": "글로벌 시장을 주도하는 ‘전기차 선도국’ 도약 추진",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290611",
+      "score": 53,
       "reasons": [
+        "이차전지",
         "AI",
         "지원제도"
       ]
     },
     {
-      "title": "화장품 수출 시장 동향·규제·평가 정보 AI 기반 플랫폼에서 한눈에 확인",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290555",
-      "score": 33,
+      "title": "“공개 소프트웨어로 여는, 행동하는 인공지능” 「2026 공개 소프트웨어 축제」 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290603",
+      "score": 41,
       "reasons": [
         "AI",
-        "지원제도"
+        "소부장"
       ]
     },
     {
-      "title": "AI와 금융이 서로의 성장동력이 되는 선순환 구조를 만들어 나가겠습니다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290556",
-      "score": 33,
+      "title": "식약처, 의약품 AI 심사 보조시스템 ‘심비’ 첫 가동",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290593",
+      "score": 38,
       "reasons": [
         "AI",
-        "지원제도"
+        "바이오"
       ]
     },
     {
-      "title": "미래 의료환경 대비, 의료 AI·의료데이터 활용 성과 공유 및 활성화 위한 협력 방안 논의",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290506",
-      "score": 33,
+      "title": "지역이 만든 앵커 우수모델 공유, 초광역 협력으로 확산한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290599",
+      "score": 30,
       "reasons": [
-        "AI",
-        "지원제도"
+        "경북",
+        "지방우대"
       ]
     },
     {
-      "title": "일하는 사람의 내일을 위한 새로운 해법, 국민과 함께 찾는다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290549",
+      "title": "우리 전기차 산업의 글로벌 도약 지원",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290608",
       "score": 28,
       "reasons": [
         "AI",
