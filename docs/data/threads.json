@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:36:06.728750",
+  "generated_at": "2026-12-02T08:41:26.489353",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,117 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "물가상황점검회의",
+      "count": 7,
+      "first": "2026-06-02",
+      "last": "2026-12-02",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282093",
+          "date": "2026-06-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283688",
+          "date": "2026-07-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285050",
+          "date": "2026-08-04",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286191",
+          "date": "2026-09-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287745",
+          "date": "2026-10-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288967",
+          "date": "2026-11-03",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290590",
+          "date": "2026-12-02",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "phrase": "모두의AI",
+      "count": 5,
+      "first": "2026-08-19",
+      "last": "2026-12-02",
+      "max_score": 38,
+      "items": [
+        {
+          "title": "「모두의 AI」 프로젝트 참여 사업자 공모 접수 결과",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285504",
+          "date": "2026-08-19",
+          "score": 38
+        },
+        {
+          "title": "「모두의 AI」 프로젝트, 사업자 선정 결과 발표",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285955",
+          "date": "2026-08-29",
+          "score": 23
+        },
+        {
+          "title": "「모두의 AI」 프로젝트 착수 간담회 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286367",
+          "date": "2026-09-04",
+          "score": 23
+        },
+        {
+          "title": "「모두의 AI」 브랜드, 국민들이 직접 만든다",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288542",
+          "date": "2026-10-26",
+          "score": 33
+        },
+        {
+          "title": "전국민 인공지능 서비스 「모두의 AI」로 확정",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290618",
+          "date": "2026-12-02",
+          "score": 23
+        }
+      ]
+    },
+    {
+      "phrase": "찾아가는기업공시설명회",
+      "count": 2,
+      "first": "2026-06-09",
+      "last": "2026-12-02",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "개정 상법 정착 및 주주가치 제고를 위한「찾아가는 기업공시 설명회」개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282341",
+          "date": "2026-06-09",
+          "score": 0
+        },
+        {
+          "title": "개정 상법 정착 등을 위한 ’26.4분기 「찾아가는 기업공시 설명회」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290598",
+          "date": "2026-12-02",
+          "score": 0
         }
       ]
     },
@@ -395,51 +506,6 @@
       ]
     },
     {
-      "phrase": "물가상황점검회의",
-      "count": 6,
-      "first": "2026-06-02",
-      "last": "2026-11-03",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282093",
-          "date": "2026-06-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283688",
-          "date": "2026-07-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285050",
-          "date": "2026-08-04",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286191",
-          "date": "2026-09-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287745",
-          "date": "2026-10-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288967",
-          "date": "2026-11-03",
-          "score": 0
-        }
-      ]
-    },
-    {
       "phrase": "제2회코리아그랜드페스티벌",
       "count": 2,
       "first": "2026-10-27",
@@ -505,39 +571,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288626",
           "date": "2026-10-28",
           "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "모두의AI",
-      "count": 4,
-      "first": "2026-08-19",
-      "last": "2026-10-26",
-      "max_score": 38,
-      "items": [
-        {
-          "title": "「모두의 AI」 프로젝트 참여 사업자 공모 접수 결과",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285504",
-          "date": "2026-08-19",
-          "score": 38
-        },
-        {
-          "title": "「모두의 AI」 프로젝트, 사업자 선정 결과 발표",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285955",
-          "date": "2026-08-29",
-          "score": 23
-        },
-        {
-          "title": "「모두의 AI」 프로젝트 착수 간담회 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286367",
-          "date": "2026-09-04",
-          "score": 23
-        },
-        {
-          "title": "「모두의 AI」 브랜드, 국민들이 직접 만든다",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288542",
-          "date": "2026-10-26",
-          "score": 33
         }
       ]
     },
