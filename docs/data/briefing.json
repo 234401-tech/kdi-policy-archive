@@ -1,59 +1,58 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T03:19:49.597864+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:10:13.046273+09:00",
   "window_hours": 24,
-  "item_count": 64,
+  "item_count": 75,
   "model": "rule-based",
   "bullets": [
-    "글로벌 시장을 주도하는 ‘전기차 선도국’ 도약 추진 (관련: 이차전지, AI, 지원제도)",
-    "“공개 소프트웨어로 여는, 행동하는 인공지능” 「2026 공개 소프트웨어 축제」 개최 (관련: AI, 소부장)",
-    "식약처, 의약품 AI 심사 보조시스템 ‘심비’ 첫 가동 (관련: AI, 바이오)"
+    "지역이 발굴한 5극3특 성장엔진, 국제공동연구로 세계 최고에 도전한다 (관련: AI, 바이오, 지원제도)",
+    "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색 (관련: AI, 바이오)",
+    "국민취업지원제도, 멈췄던 내일이 다시 출근합니다 (관련: AI, 지원제도)"
   ],
   "top": [
     {
-      "title": "글로벌 시장을 주도하는 ‘전기차 선도국’ 도약 추진",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290611",
-      "score": 53,
+      "title": "지역이 발굴한 5극3특 성장엔진, 국제공동연구로 세계 최고에 도전한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290690",
+      "score": 43,
       "reasons": [
-        "이차전지",
         "AI",
+        "바이오",
         "지원제도"
       ]
     },
     {
-      "title": "“공개 소프트웨어로 여는, 행동하는 인공지능” 「2026 공개 소프트웨어 축제」 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290603",
-      "score": 41,
-      "reasons": [
-        "AI",
-        "소부장"
-      ]
-    },
-    {
-      "title": "식약처, 의약품 AI 심사 보조시스템 ‘심비’ 첫 가동",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290593",
-      "score": 38,
+      "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290734",
+      "score": 43,
       "reasons": [
         "AI",
         "바이오"
       ]
     },
     {
-      "title": "지역이 만든 앵커 우수모델 공유, 초광역 협력으로 확산한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290599",
-      "score": 30,
-      "reasons": [
-        "경북",
-        "지방우대"
-      ]
-    },
-    {
-      "title": "우리 전기차 산업의 글로벌 도약 지원",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290608",
+      "title": "국민취업지원제도, 멈췄던 내일이 다시 출근합니다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290735",
       "score": 28,
       "reasons": [
         "AI",
         "지원제도"
+      ]
+    },
+    {
+      "title": "2027년도 행정안전부 예산 86조 2,971억 원 확정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290715",
+      "score": 26,
+      "reasons": [
+        "AI",
+        "지방우대"
+      ]
+    },
+    {
+      "title": "차단해도 다시 살아나는 불법사이트, 인공지능으로 끝까지 찾아낸다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290656",
+      "score": 23,
+      "reasons": [
+        "AI"
       ]
     }
   ]
