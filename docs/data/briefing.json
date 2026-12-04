@@ -1,37 +1,36 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:10:13.046273+09:00",
+  "generated_at": "2026-12-04T20:34:53.135353+09:00",
   "window_hours": 24,
-  "item_count": 75,
+  "item_count": 48,
   "model": "rule-based",
   "bullets": [
-    "지역이 발굴한 5극3특 성장엔진, 국제공동연구로 세계 최고에 도전한다 (관련: AI, 바이오, 지원제도)",
-    "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색 (관련: AI, 바이오)",
-    "국민취업지원제도, 멈췄던 내일이 다시 출근합니다 (관련: AI, 지원제도)"
+    "인공지능 활용 지역문화 소재 방송프로그램 선봬 (관련: AI, 지원제도)",
+    "2027년 재정경제부 소관 예산 39.0조원 확정 (관련: 소부장, 지원제도)",
+    "자율운항선박 조기 상용화, 정부가 뒷받침한다 (관련: AI, 지원제도)"
   ],
   "top": [
     {
-      "title": "지역이 발굴한 5극3특 성장엔진, 국제공동연구로 세계 최고에 도전한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290690",
-      "score": 43,
+      "title": "인공지능 활용 지역문화 소재 방송프로그램 선봬",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290792",
+      "score": 33,
       "reasons": [
         "AI",
-        "바이오",
         "지원제도"
       ]
     },
     {
-      "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290734",
-      "score": 43,
+      "title": "2027년 재정경제부 소관 예산 39.0조원 확정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290756",
+      "score": 28,
       "reasons": [
-        "AI",
-        "바이오"
+        "소부장",
+        "지원제도"
       ]
     },
     {
-      "title": "국민취업지원제도, 멈췄던 내일이 다시 출근합니다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290735",
+      "title": "자율운항선박 조기 상용화, 정부가 뒷받침한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290742",
       "score": 28,
       "reasons": [
         "AI",
@@ -39,17 +38,16 @@
       ]
     },
     {
-      "title": "2027년도 행정안전부 예산 86조 2,971억 원 확정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290715",
-      "score": 26,
+      "title": "학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290770",
+      "score": 23,
       "reasons": [
-        "AI",
-        "지방우대"
+        "AI"
       ]
     },
     {
-      "title": "차단해도 다시 살아나는 불법사이트, 인공지능으로 끝까지 찾아낸다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290656",
+      "title": "자율형 인공지능 생태계 조성, 국민이 체감하는 서비스로",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290799",
       "score": 23,
       "reasons": [
         "AI"
