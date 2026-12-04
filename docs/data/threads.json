@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:13:02.233624",
+  "generated_at": "2026-12-04T07:42:40.707861",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,27 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "FSS어린이금융스쿨",
+      "count": 2,
+      "first": "2026-06-24",
+      "last": "2026-12-04",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "「FSS 어린이 금융스쿨」7기 참가자를 모집합니다.",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283156",
+          "date": "2026-06-24",
+          "score": 0
+        },
+        {
+          "title": "「FSS 어린이 금융스쿨」8기 참가자를 모집합니다.",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290762",
+          "date": "2026-12-04",
+          "score": 0
         }
       ]
     },
