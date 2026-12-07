@@ -1,18 +1,26 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:34:53.135353+09:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:22:07.722497+09:00",
   "window_hours": 24,
-  "item_count": 48,
+  "item_count": 24,
   "model": "rule-based",
   "bullets": [
-    "인공지능 활용 지역문화 소재 방송프로그램 선봬 (관련: AI, 지원제도)",
-    "2027년 재정경제부 소관 예산 39.0조원 확정 (관련: 소부장, 지원제도)",
-    "자율운항선박 조기 상용화, 정부가 뒷받침한다 (관련: AI, 지원제도)"
+    "경기도 특사경 등 지자체와 대부중개사이트를 공동점검한 결과, 파악된 소비자 유의사항을 안내드립니다. (관련: 포항)",
+    "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다 (관련: AI, 지원제도)",
+    "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최 (관련: AI)"
   ],
   "top": [
     {
-      "title": "인공지능 활용 지역문화 소재 방송프로그램 선봬",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290792",
+      "title": "경기도 특사경 등 지자체와 대부중개사이트를 공동점검한 결과, 파악된 소비자 유의사항을 안내드립니다.",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290817",
+      "score": 45,
+      "reasons": [
+        "포항"
+      ]
+    },
+    {
+      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290822",
       "score": 33,
       "reasons": [
         "AI",
@@ -20,37 +28,27 @@
       ]
     },
     {
-      "title": "2027년 재정경제부 소관 예산 39.0조원 확정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290756",
-      "score": 28,
-      "reasons": [
-        "소부장",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "자율운항선박 조기 상용화, 정부가 뒷받침한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290742",
-      "score": 28,
-      "reasons": [
-        "AI",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290770",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290801",
       "score": 23,
       "reasons": [
         "AI"
       ]
     },
     {
-      "title": "자율형 인공지능 생태계 조성, 국민이 체감하는 서비스로",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290799",
+      "title": "초·중등학교에서 대학까지, 과기정통부·교육부가 인공지능 인재양성을 뒷받침합니다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290809",
       "score": 23,
       "reasons": [
         "AI"
+      ]
+    },
+    {
+      "title": "남미 거대 시장의 문을 다시 두드린다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290813",
+      "score": 18,
+      "reasons": [
+        "소부장"
       ]
     }
   ]
