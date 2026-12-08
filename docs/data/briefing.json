@@ -1,26 +1,28 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:22:07.722497+09:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:20:54.158029+09:00",
   "window_hours": 24,
-  "item_count": 24,
+  "item_count": 72,
   "model": "rule-based",
   "bullets": [
-    "경기도 특사경 등 지자체와 대부중개사이트를 공동점검한 결과, 파악된 소비자 유의사항을 안내드립니다. (관련: 포항)",
-    "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다 (관련: AI, 지원제도)",
-    "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최 (관련: AI)"
+    "조달청, 2027년도 예산 3,749억원 확정 (관련: AI, 소부장, 지원제도)",
+    "국민이 개발한 재난관리 인공지능(AI) 전환 해법, 우수작 3점 선정 (관련: AI, 지원제도)",
+    "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 (관련: AI, 지원제도)"
   ],
   "top": [
     {
-      "title": "경기도 특사경 등 지자체와 대부중개사이트를 공동점검한 결과, 파악된 소비자 유의사항을 안내드립니다.",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290817",
-      "score": 45,
+      "title": "조달청, 2027년도 예산 3,749억원 확정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290853",
+      "score": 46,
       "reasons": [
-        "포항"
+        "AI",
+        "소부장",
+        "지원제도"
       ]
     },
     {
-      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290822",
+      "title": "국민이 개발한 재난관리 인공지능(AI) 전환 해법, 우수작 3점 선정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290858",
       "score": 33,
       "reasons": [
         "AI",
@@ -28,27 +30,30 @@
       ]
     },
     {
-      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290801",
-      "score": 23,
+      "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290903",
+      "score": 33,
       "reasons": [
-        "AI"
+        "AI",
+        "지원제도"
       ]
     },
     {
-      "title": "초·중등학교에서 대학까지, 과기정통부·교육부가 인공지능 인재양성을 뒷받침합니다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290809",
-      "score": 23,
+      "title": "수출 장벽 해외인증, 이제 한 곳에서 해결한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290835",
+      "score": 28,
       "reasons": [
-        "AI"
+        "AI",
+        "지원제도"
       ]
     },
     {
-      "title": "남미 거대 시장의 문을 다시 두드린다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290813",
-      "score": 18,
+      "title": "국민 눈높이에서 철도 안전의 답을 찾다 … 제9회 철도안전 혁신대회 성료",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290844",
+      "score": 28,
       "reasons": [
-        "소부장"
+        "AI",
+        "지원제도"
       ]
     }
   ]
