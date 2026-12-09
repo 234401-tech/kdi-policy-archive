@@ -1,56 +1,58 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T17:20:54.158029+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:45:49.360129+09:00",
   "window_hours": 24,
-  "item_count": 72,
+  "item_count": 73,
   "model": "rule-based",
   "bullets": [
-    "조달청, 2027년도 예산 3,749억원 확정 (관련: AI, 소부장, 지원제도)",
-    "국민이 개발한 재난관리 인공지능(AI) 전환 해법, 우수작 3점 선정 (관련: AI, 지원제도)",
-    "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다 (관련: AI, 지원제도)"
+    "미래 산업 경쟁력의 핵심 기반, 소재 연구개발 연구단 성과공유회 개최 (관련: 이차전지, 수소, AI)",
+    "세계 최대 바이오 생산도시 송도에서 ‘인공지능(AI) 바이오 인재 양성‘ 나선다 (관련: AI, 바이오)",
+    "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "조달청, 2027년도 예산 3,749억원 확정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290853",
-      "score": 46,
+      "title": "미래 산업 경쟁력의 핵심 기반, 소재 연구개발 연구단 성과공유회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290940",
+      "score": 96,
       "reasons": [
+        "이차전지",
+        "수소",
         "AI",
         "소부장",
-        "지원제도"
+        "바이오"
       ]
     },
     {
-      "title": "국민이 개발한 재난관리 인공지능(AI) 전환 해법, 우수작 3점 선정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290858",
+      "title": "세계 최대 바이오 생산도시 송도에서 ‘인공지능(AI) 바이오 인재 양성‘ 나선다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290950",
+      "score": 43,
+      "reasons": [
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290963",
+      "score": 43,
+      "reasons": [
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "제7차 한-카타르 고위급 전략협의회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290955",
+      "score": 36,
+      "reasons": [
+        "AI",
+        "소부장"
+      ]
+    },
+    {
+      "title": "국민안전산업펀드 105억 원 첫 결성… 12월부터 본격적인 투자 개시",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290945",
       "score": 33,
-      "reasons": [
-        "AI",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290903",
-      "score": 33,
-      "reasons": [
-        "AI",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "수출 장벽 해외인증, 이제 한 곳에서 해결한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290835",
-      "score": 28,
-      "reasons": [
-        "AI",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "국민 눈높이에서 철도 안전의 답을 찾다 … 제9회 철도안전 혁신대회 성료",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290844",
-      "score": 28,
       "reasons": [
         "AI",
         "지원제도"
