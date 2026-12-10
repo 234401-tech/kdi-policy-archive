@@ -1,61 +1,62 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T16:45:49.360129+09:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T20:21:51.041951+09:00",
   "window_hours": 24,
-  "item_count": 73,
+  "item_count": 128,
   "model": "rule-based",
   "bullets": [
-    "미래 산업 경쟁력의 핵심 기반, 소재 연구개발 연구단 성과공유회 개최 (관련: 이차전지, 수소, AI)",
-    "세계 최대 바이오 생산도시 송도에서 ‘인공지능(AI) 바이오 인재 양성‘ 나선다 (관련: AI, 바이오)",
-    "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화 (관련: AI, 바이오)"
+    "“새로운 시장은 열고 투자의 길은 넓히는” 기업 투자·혁신 지원, 총 16.4조원 규모의 현장대기 투자 프로젝트 신속 이행 (관련: 이차전지, AI, 에너지)",
+    "첨단기술의 공통 병목과 미지 영역 개척, 융합연구로 돌파구 찾는다 (관련: 포항, AI)",
+    "새로운 시장은 열고, 투자의 길은 넓힙니다. (관련: 이차전지, AI, 바이오)"
   ],
   "top": [
     {
-      "title": "미래 산업 경쟁력의 핵심 기반, 소재 연구개발 연구단 성과공유회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290940",
-      "score": 96,
+      "title": "“새로운 시장은 열고 투자의 길은 넓히는” 기업 투자·혁신 지원, 총 16.4조원 규모의 현장대기 투자 프로젝트 신속 이행",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291003",
+      "score": 65,
       "reasons": [
         "이차전지",
-        "수소",
         "AI",
-        "소부장",
-        "바이오"
-      ]
-    },
-    {
-      "title": "세계 최대 바이오 생산도시 송도에서 ‘인공지능(AI) 바이오 인재 양성‘ 나선다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290950",
-      "score": 43,
-      "reasons": [
-        "AI",
-        "바이오"
-      ]
-    },
-    {
-      "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290963",
-      "score": 43,
-      "reasons": [
-        "AI",
-        "바이오"
-      ]
-    },
-    {
-      "title": "제7차 한-카타르 고위급 전략협의회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290955",
-      "score": 36,
-      "reasons": [
-        "AI",
-        "소부장"
-      ]
-    },
-    {
-      "title": "국민안전산업펀드 105억 원 첫 결성… 12월부터 본격적인 투자 개시",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290945",
-      "score": 33,
-      "reasons": [
-        "AI",
+        "에너지",
         "지원제도"
+      ]
+    },
+    {
+      "title": "첨단기술의 공통 병목과 미지 영역 개척, 융합연구로 돌파구 찾는다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291002",
+      "score": 63,
+      "reasons": [
+        "포항",
+        "AI"
+      ]
+    },
+    {
+      "title": "새로운 시장은 열고, 투자의 길은 넓힙니다.",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291004",
+      "score": 58,
+      "reasons": [
+        "이차전지",
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "규제합리화, 현장에서 답을 찾다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290991",
+      "score": 50,
+      "reasons": [
+        "이차전지",
+        "바이오",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "통상교섭본부장, 「G7 핵심광물 장관회의 (화상) 」 참석",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290983",
+      "score": 43,
+      "reasons": [
+        "이차전지",
+        "소부장"
       ]
     }
   ]
