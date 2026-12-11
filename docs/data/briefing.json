@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T20:21:51.041951+09:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:08:48.825415+09:00",
   "window_hours": 24,
-  "item_count": 128,
+  "item_count": 26,
   "model": "rule-based",
   "bullets": [
-    "“새로운 시장은 열고 투자의 길은 넓히는” 기업 투자·혁신 지원, 총 16.4조원 규모의 현장대기 투자 프로젝트 신속 이행 (관련: 이차전지, AI, 에너지)",
-    "첨단기술의 공통 병목과 미지 영역 개척, 융합연구로 돌파구 찾는다 (관련: 포항, AI)",
-    "새로운 시장은 열고, 투자의 길은 넓힙니다. (관련: 이차전지, AI, 바이오)"
+    "내년 1분기, 첨단연구장비 기술개발 단계별 이행안 마련 추진 (관련: 이차전지, 바이오, 지원제도)",
+    "지역에서 시작한 인공지능·디지털 혁신, 전국으로 확산한다 (관련: 경북, AI)",
+    "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 ‘순환경제’ 10년 대계(大計) 가동 (관련: 이차전지, 소부장)"
   ],
   "top": [
     {
-      "title": "“새로운 시장은 열고 투자의 길은 넓히는” 기업 투자·혁신 지원, 총 16.4조원 규모의 현장대기 투자 프로젝트 신속 이행",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291003",
-      "score": 65,
-      "reasons": [
-        "이차전지",
-        "AI",
-        "에너지",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "첨단기술의 공통 병목과 미지 영역 개척, 융합연구로 돌파구 찾는다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291002",
-      "score": 63,
-      "reasons": [
-        "포항",
-        "AI"
-      ]
-    },
-    {
-      "title": "새로운 시장은 열고, 투자의 길은 넓힙니다.",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291004",
-      "score": 58,
-      "reasons": [
-        "이차전지",
-        "AI",
-        "바이오"
-      ]
-    },
-    {
-      "title": "규제합리화, 현장에서 답을 찾다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290991",
+      "title": "내년 1분기, 첨단연구장비 기술개발 단계별 이행안 마련 추진",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291146",
       "score": 50,
       "reasons": [
         "이차전지",
@@ -51,12 +21,37 @@
       ]
     },
     {
-      "title": "통상교섭본부장, 「G7 핵심광물 장관회의 (화상) 」 참석",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290983",
+      "title": "지역에서 시작한 인공지능·디지털 혁신, 전국으로 확산한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291150",
+      "score": 45,
+      "reasons": [
+        "경북",
+        "AI"
+      ]
+    },
+    {
+      "title": "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 ‘순환경제’ 10년 대계(大計) 가동",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291059",
       "score": 43,
       "reasons": [
         "이차전지",
         "소부장"
+      ]
+    },
+    {
+      "title": "과기정통부, 제조 인공지능 혁신의 거점이 될 ‘경남 이노베이션아카데미’ 신설",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291157",
+      "score": 23,
+      "reasons": [
+        "AI"
+      ]
+    },
+    {
+      "title": "인공지능서비스 이용자 선택권 보장 제도 민관이 함께 마련한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291153",
+      "score": 23,
+      "reasons": [
+        "AI"
       ]
     }
   ]
