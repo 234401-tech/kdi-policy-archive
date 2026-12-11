@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:55:53.178226",
+  "generated_at": "2026-12-11T14:44:05.772950",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,33 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "전국민인공지능경진대회",
+      "count": 3,
+      "first": "2026-05-27",
+      "last": "2026-12-11",
+      "max_score": 33,
+      "items": [
+        {
+          "title": "「전 국민 인공지능 경진대회」, 100만 명 이상 참여 기대되는 온라인 인공지능 체험 축제 “클릭 온 인공지능(AI) 시즌1” 시작(오픈)",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281647",
+          "date": "2026-05-27",
+          "score": 23
+        },
+        {
+          "title": "「전 국민 인공지능 경진대회」 개막 3개월 만에 참가자 100만 명 돌파",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283470",
+          "date": "2026-06-29",
+          "score": 33
+        },
+        {
+          "title": "2026년, 500만이 참여한 「전 국민 인공지능 경진대회」 「전 국민 인공지능 축제」로 대미를 장식하다",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291200",
+          "date": "2026-12-11",
+          "score": 23
         }
       ]
     },
@@ -1458,27 +1485,6 @@
           "title": "「WGBI 상시점검 및 투자유치 추진단」 제8차 회의 개최",
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283569",
           "date": "2026-06-30",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "제48차유네스코세계유산위원회",
-      "count": 2,
-      "first": "2026-05-14",
-      "last": "2026-06-29",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "「제48차 유네스코 세계유산위원회」 기념주화 발행",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281052",
-          "date": "2026-05-14",
-          "score": 0
-        },
-        {
-          "title": "「제48차 유네스코 세계유산위원회」 기념주화 교부일정 및 온·오프라인 판매 안내",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283418",
-          "date": "2026-06-29",
           "score": 0
         }
       ]
