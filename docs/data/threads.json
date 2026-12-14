@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:00:03.234024",
+  "generated_at": "2026-12-14T04:18:59.016266",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,78 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "데이터로읽는우리교육",
+      "count": 7,
+      "first": "2026-06-02",
+      "last": "2026-12-14",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "「데이터로 읽는 우리 교육」 제6호 발간: 안전하고 건강한 어린이집·유치원, 행복한 우리 아이",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281997",
+          "date": "2026-06-02",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제9호 발간: 포용교육 시대, 특수교육이 만들어가는 변화",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284144",
+          "date": "2026-07-13",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제11호 발간: 통계로 보는 BK21사업",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285226",
+          "date": "2026-08-10",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제14호 발간",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287177",
+          "date": "2026-09-21",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제17호 발간",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288878",
+          "date": "2026-11-02",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제19호 발간",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290376",
+          "date": "2026-11-30",
+          "score": 0
+        },
+        {
+          "title": "「데이터로 읽는 우리 교육」 제20호 발간",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291241",
+          "date": "2026-12-14",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "phrase": "소비자경보",
+      "count": 2,
+      "first": "2026-07-06",
+      "last": "2026-12-14",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "카드 부정 사용 피해를 줄이기 위한 「소비자경보」발령",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283828",
+          "date": "2026-07-06",
+          "score": 0
+        },
+        {
+          "title": "택배·교통범칙금 사칭 스미싱 증가「소비자경보」발령",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291239",
+          "date": "2026-12-14",
+          "score": 0
         }
       ]
     },
@@ -307,51 +379,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290547",
           "date": "2026-12-01",
           "score": 15
-        }
-      ]
-    },
-    {
-      "phrase": "데이터로읽는우리교육",
-      "count": 6,
-      "first": "2026-06-02",
-      "last": "2026-11-30",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "「데이터로 읽는 우리 교육」 제6호 발간: 안전하고 건강한 어린이집·유치원, 행복한 우리 아이",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281997",
-          "date": "2026-06-02",
-          "score": 0
-        },
-        {
-          "title": "「데이터로 읽는 우리 교육」 제9호 발간: 포용교육 시대, 특수교육이 만들어가는 변화",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284144",
-          "date": "2026-07-13",
-          "score": 0
-        },
-        {
-          "title": "「데이터로 읽는 우리 교육」 제11호 발간: 통계로 보는 BK21사업",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285226",
-          "date": "2026-08-10",
-          "score": 0
-        },
-        {
-          "title": "「데이터로 읽는 우리 교육」 제14호 발간",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287177",
-          "date": "2026-09-21",
-          "score": 0
-        },
-        {
-          "title": "「데이터로 읽는 우리 교육」 제17호 발간",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288878",
-          "date": "2026-11-02",
-          "score": 0
-        },
-        {
-          "title": "「데이터로 읽는 우리 교육」 제19호 발간",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290376",
-          "date": "2026-11-30",
-          "score": 0
         }
       ]
     },
@@ -1465,27 +1492,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283847",
           "date": "2026-07-06",
           "score": 10
-        }
-      ]
-    },
-    {
-      "phrase": "WGBI상시점검및투자유치추진단",
-      "count": 2,
-      "first": "2026-05-29",
-      "last": "2026-06-30",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "「WGBI 상시점검 및 투자유치 추진단」 제7차 회의 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281879",
-          "date": "2026-05-29",
-          "score": 0
-        },
-        {
-          "title": "「WGBI 상시점검 및 투자유치 추진단」 제8차 회의 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283569",
-          "date": "2026-06-30",
-          "score": 0
         }
       ]
     }
