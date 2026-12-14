@@ -1,57 +1,58 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T21:08:48.825415+09:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:52:47.546327+09:00",
   "window_hours": 24,
-  "item_count": 26,
+  "item_count": 29,
   "model": "rule-based",
   "bullets": [
-    "내년 1분기, 첨단연구장비 기술개발 단계별 이행안 마련 추진 (관련: 이차전지, 바이오, 지원제도)",
-    "지역에서 시작한 인공지능·디지털 혁신, 전국으로 확산한다 (관련: 경북, AI)",
-    "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 ‘순환경제’ 10년 대계(大計) 가동 (관련: 이차전지, 소부장)"
+    "산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응 (관련: 이차전지, AI, 소부장)",
+    "폴리텍대학, 800개 작품 중 뽑힌 8팀, ‘캡스톤 프로젝트 작품대회‘ 본선 격돌 (관련: 이차전지, AI)",
+    "산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상 (관련: 소부장, 에너지)"
   ],
   "top": [
     {
-      "title": "내년 1분기, 첨단연구장비 기술개발 단계별 이행안 마련 추진",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291146",
-      "score": 50,
+      "title": "산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291230",
+      "score": 76,
       "reasons": [
         "이차전지",
-        "바이오",
+        "AI",
+        "소부장",
         "지원제도"
       ]
     },
     {
-      "title": "지역에서 시작한 인공지능·디지털 혁신, 전국으로 확산한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291150",
-      "score": 45,
-      "reasons": [
-        "경북",
-        "AI"
-      ]
-    },
-    {
-      "title": "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 ‘순환경제’ 10년 대계(大計) 가동",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291059",
+      "title": "폴리텍대학, 800개 작품 중 뽑힌 8팀, ‘캡스톤 프로젝트 작품대회‘ 본선 격돌",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291225",
       "score": 43,
       "reasons": [
         "이차전지",
-        "소부장"
+        "AI"
       ]
     },
     {
-      "title": "과기정통부, 제조 인공지능 혁신의 거점이 될 ‘경남 이노베이션아카데미’ 신설",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291157",
-      "score": 23,
+      "title": "산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291229",
+      "score": 30,
+      "reasons": [
+        "소부장",
+        "에너지"
+      ]
+    },
+    {
+      "title": "사회적 리더들의 미래 이야기, 「미래를 그리는 대담」",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291223",
+      "score": 18,
       "reasons": [
         "AI"
       ]
     },
     {
-      "title": "인공지능서비스 이용자 선택권 보장 제도 민관이 함께 마련한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291153",
-      "score": 23,
+      "title": "“어촌지역 특성에 맞게 세밀하게 지원”... 해수부, 2028년 어촌뉴딜3.0 공모 설명회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291227",
+      "score": 15,
       "reasons": [
-        "AI"
+        "지원제도"
       ]
     }
   ]
