@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T19:52:47.546327+09:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:53:07.989950+09:00",
   "window_hours": 24,
-  "item_count": 29,
+  "item_count": 143,
   "model": "rule-based",
   "bullets": [
-    "산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응 (관련: 이차전지, AI, 소부장)",
-    "폴리텍대학, 800개 작품 중 뽑힌 8팀, ‘캡스톤 프로젝트 작품대회‘ 본선 격돌 (관련: 이차전지, AI)",
-    "산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상 (관련: 소부장, 에너지)"
+    "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스 (관련: 철강, AI)",
+    "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최 (관련: AI, 지원제도)",
+    "낙동강 상류 복류수 실증실험 결과를 대구 시민과 직접 공유한다 (관련: 경북, 지원제도)"
   ],
   "top": [
     {
-      "title": "산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291230",
-      "score": 76,
+      "title": "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291305",
+      "score": 45,
       "reasons": [
-        "이차전지",
+        "철강",
+        "AI"
+      ]
+    },
+    {
+      "title": "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291308",
+      "score": 38,
+      "reasons": [
         "AI",
-        "소부장",
         "지원제도"
       ]
     },
     {
-      "title": "폴리텍대학, 800개 작품 중 뽑힌 8팀, ‘캡스톤 프로젝트 작품대회‘ 본선 격돌",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291225",
-      "score": 43,
+      "title": "낙동강 상류 복류수 실증실험 결과를 대구 시민과 직접 공유한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291290",
+      "score": 37,
       "reasons": [
-        "이차전지",
-        "AI"
+        "경북",
+        "지원제도"
       ]
     },
     {
-      "title": "산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291229",
-      "score": 30,
+      "title": "제1차 한일 산업통상정책대화 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291292",
+      "score": 36,
       "reasons": [
-        "소부장",
-        "에너지"
+        "AI",
+        "소부장"
       ]
     },
     {
-      "title": "사회적 리더들의 미래 이야기, 「미래를 그리는 대담」",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291223",
-      "score": 18,
+      "title": "인공지능(AI) 시대 필수 경쟁력, 공공데이터",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291312",
+      "score": 33,
       "reasons": [
-        "AI"
-      ]
-    },
-    {
-      "title": "“어촌지역 특성에 맞게 세밀하게 지원”... 해수부, 2028년 어촌뉴딜3.0 공모 설명회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291227",
-      "score": 15,
-      "reasons": [
+        "AI",
         "지원제도"
       ]
     }
