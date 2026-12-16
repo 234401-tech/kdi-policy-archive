@@ -1,27 +1,47 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:53:07.989950+09:00",
+  "generated_at": "2026-12-16T19:13:41.973059+09:00",
   "window_hours": 24,
-  "item_count": 143,
+  "item_count": 165,
   "model": "rule-based",
   "bullets": [
-    "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스 (관련: 철강, AI)",
-    "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최 (관련: AI, 지원제도)",
-    "낙동강 상류 복류수 실증실험 결과를 대구 시민과 직접 공유한다 (관련: 경북, 지원제도)"
+    "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다. (관련: AI, 바이오, 지원제도)",
+    "조달청, 혁신제품 스카우터 도입 이후 최대 규모 데모데이 개최 (관련: AI, 바이오, 지원제도)",
+    "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291305",
-      "score": 45,
+      "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다.",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291494",
+      "score": 48,
       "reasons": [
-        "철강",
-        "AI"
+        "AI",
+        "바이오",
+        "지원제도"
       ]
     },
     {
-      "title": "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291308",
+      "title": "조달청, 혁신제품 스카우터 도입 이후 최대 규모 데모데이 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291429",
+      "score": 43,
+      "reasons": [
+        "AI",
+        "바이오",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291448",
+      "score": 43,
+      "reasons": [
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291444",
       "score": 38,
       "reasons": [
         "AI",
@@ -29,30 +49,12 @@
       ]
     },
     {
-      "title": "낙동강 상류 복류수 실증실험 결과를 대구 시민과 직접 공유한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291290",
-      "score": 37,
-      "reasons": [
-        "경북",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "제1차 한일 산업통상정책대화 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291292",
-      "score": 36,
+      "title": "‘제각각 바이오’ 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291498",
+      "score": 38,
       "reasons": [
         "AI",
-        "소부장"
-      ]
-    },
-    {
-      "title": "인공지능(AI) 시대 필수 경쟁력, 공공데이터",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291312",
-      "score": 33,
-      "reasons": [
-        "AI",
-        "지원제도"
+        "바이오"
       ]
     }
   ]
