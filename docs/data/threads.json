@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:37:01.044907",
+  "generated_at": "2026-12-16T07:56:49.562502",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,48 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "온라인광고대행불법행위대응TF",
+      "count": 2,
+      "first": "2026-05-13",
+      "last": "2026-12-16",
+      "max_score": 10,
+      "items": [
+        {
+          "title": "「온라인 광고대행 불법행위 대응 TF」 18개 광고대행업체 수사의뢰",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=280915",
+          "date": "2026-05-13",
+          "score": 10
+        },
+        {
+          "title": "「온라인 광고대행 불법행위 대응 TF」 6개 광고대행업체 수사 의뢰",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291459",
+          "date": "2026-12-16",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "phrase": "외환건전성협의회겸MSCI선진국지수편입추진TF",
+      "count": 2,
+      "first": "2026-08-18",
+      "last": "2026-12-16",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "「외환건전성협의회 겸 MSCI 선진국 지수 편입추진 TF」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285469",
+          "date": "2026-08-18",
+          "score": 0
+        },
+        {
+          "title": "제4차 「외환건전성협의회 겸 MSCI 선진국 지수 편입추진 TF」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291496",
+          "date": "2026-12-16",
+          "score": 0
         }
       ]
     },
@@ -1432,66 +1474,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284230",
           "date": "2026-07-14",
           "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "국민참여형국민성장펀드",
-      "count": 5,
-      "first": "2026-05-19",
-      "last": "2026-07-06",
-      "max_score": 15,
-      "items": [
-        {
-          "title": "「국민참여형 국민성장펀드」가입 관련 주요 문의사항(FAQ)에 대해 답변드립니다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281297",
-          "date": "2026-05-19",
-          "score": 15
-        },
-        {
-          "title": "5.22일 출시를 앞두고 「국민참여형 국민성장펀드」 판매를 위한 준비상황을 점검하였습니다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281375",
-          "date": "2026-05-20",
-          "score": 15
-        },
-        {
-          "title": "「국민참여형 국민성장펀드」 투자구조와 우선 손실 부담(후순위 출자)의 구체적 내용을 설명드립니다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281476",
-          "date": "2026-05-22",
-          "score": 15
-        },
-        {
-          "title": "「국민참여형 국민성장펀드」의 운용사들과 함께 국민재산의 운용성과를 높일 수 있는 방안을 논의하였습니다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282622",
-          "date": "2026-06-15",
-          "score": 15
-        },
-        {
-          "title": "제2차「국민참여형 국민성장펀드」모집을 위해 자펀드 운용사(10개) 선정 절차를 개시합니다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283870",
-          "date": "2026-07-06",
-          "score": 15
-        }
-      ]
-    },
-    {
-      "phrase": "퀀텀코리아2026",
-      "count": 2,
-      "first": "2026-07-02",
-      "last": "2026-07-06",
-      "max_score": 18,
-      "items": [
-        {
-          "title": "세계 양자 기술의 현재와 미래가 한자리에, 「퀀텀 코리아 2026」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283702",
-          "date": "2026-07-02",
-          "score": 18
-        },
-        {
-          "title": "「퀀텀코리아2026」, 글로벌 양자협력의 플랫폼으로 도약하다.",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283847",
-          "date": "2026-07-06",
-          "score": 10
         }
       ]
     }
