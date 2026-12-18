@@ -1,60 +1,59 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T12:21:26.673680+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:31:16.825214+09:00",
   "window_hours": 24,
-  "item_count": 84,
+  "item_count": 73,
   "model": "rule-based",
   "bullets": [
-    "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다. (관련: AI, 바이오, 지원제도)",
-    "조달청, 혁신제품 스카우터 도입 이후 최대 규모 데모데이 개최 (관련: AI, 바이오, 지원제도)",
-    "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다 (관련: AI, 바이오)"
+    "일의 가치에 맞는 보상, 임금체계 개선에서 길을 찾다 (관련: 철강, 바이오, 지원제도)",
+    "산업용 양자컴퓨팅 플랫폼 ‘큐브릿지’, 기업 대상 서비스 최초 공개 (관련: AI, 소부장, 지원제도)",
+    "식약처, 바이오의약품 분야 민·관 협력 성과 공유 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다.",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291494",
-      "score": 48,
+      "title": "일의 가치에 맞는 보상, 임금체계 개선에서 길을 찾다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291574",
+      "score": 47,
       "reasons": [
-        "AI",
+        "철강",
         "바이오",
         "지원제도"
       ]
     },
     {
-      "title": "조달청, 혁신제품 스카우터 도입 이후 최대 규모 데모데이 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291429",
-      "score": 43,
+      "title": "산업용 양자컴퓨팅 플랫폼 ‘큐브릿지’, 기업 대상 서비스 최초 공개",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291586",
+      "score": 46,
       "reasons": [
         "AI",
-        "바이오",
+        "소부장",
         "지원제도"
       ]
     },
     {
-      "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291448",
-      "score": 43,
+      "title": "식약처, 바이오의약품 분야 민·관 협력 성과 공유",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291559",
+      "score": 38,
       "reasons": [
         "AI",
         "바이오"
       ]
     },
     {
-      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291444",
-      "score": 38,
+      "title": "행안부, ‘2026년 사회연대경제 혁신모델’ 우수 지방정부 9곳 선정, 총 11억 원 지원",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291552",
+      "score": 32,
       "reasons": [
-        "AI",
+        "경북",
         "지원제도"
       ]
     },
     {
-      "title": "‘제각각 바이오’ 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291498",
-      "score": 38,
+      "title": "국가AI전략위, AI 시대 민주주의의 미래와 대응 방향 모색",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291589",
+      "score": 23,
       "reasons": [
-        "AI",
-        "바이오"
+        "AI"
       ]
     }
   ]
