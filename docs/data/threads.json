@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:29:08.806504",
+  "generated_at": "2026-12-18T04:56:55.915137",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,27 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "모두의수출",
+      "count": 2,
+      "first": "2026-12-03",
+      "last": "2026-12-18",
+      "max_score": 32,
+      "items": [
+        {
+          "title": "관세청, 내수기업·소상공인 해외진출 돕는 「모두의 수출」 종합대책 추진",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290736",
+          "date": "2026-12-03",
+          "score": 0
+        },
+        {
+          "title": "이종욱 관세청장, K-뷰티 수출 현장 방문... 지역 협업 기반 「모두의 수출」 성과 창출 총력",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291602",
+          "date": "2026-12-18",
+          "score": 32
         }
       ]
     },
@@ -1453,27 +1474,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284994",
           "date": "2026-08-03",
           "score": 15
-        }
-      ]
-    },
-    {
-      "phrase": "청년미래플러스",
-      "count": 2,
-      "first": "2026-06-10",
-      "last": "2026-07-20",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "유망산업의 기업 현직자 멘토링·직무교육 「청년미래플러스」 사업에 온라인 신청하세요!",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282472",
-          "date": "2026-06-10",
-          "score": 0
-        },
-        {
-          "title": "“청년의 취업성공 경험이 미래를 바꾼다” 「청년미래플러스」 열린 소통 간담회 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284448",
-          "date": "2026-07-20",
-          "score": 0
         }
       ]
     }
