@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:45:59.667120",
+  "generated_at": "2026-12-22T11:16:50.244513",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,60 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "고등교육법시행령",
+      "count": 4,
+      "first": "2026-07-14",
+      "last": "2026-12-22",
+      "max_score": 22,
+      "items": [
+        {
+          "title": "「고등교육법 시행령」 및 「지방대육성법 시행령」 일부개정령안 국무회의 통과",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284233",
+          "date": "2026-07-14",
+          "score": 22
+        },
+        {
+          "title": "「고등교육법 시행령」 및 「대학 등록금에 관한 규칙」 입법예고",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288576",
+          "date": "2026-10-27",
+          "score": 0
+        },
+        {
+          "title": "「고등교육기관의 평가·인증 등에 관한 규정」 및 「고등교육법 시행령」 일부개정령안 국무회의 통과",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=289686",
+          "date": "2026-11-17",
+          "score": 0
+        },
+        {
+          "title": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291806",
+          "date": "2026-12-22",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "phrase": "모두의한국어",
+      "count": 2,
+      "first": "2026-05-20",
+      "last": "2026-12-22",
+      "max_score": 23,
+      "items": [
+        {
+          "title": "“교과서 어휘부터 실전 표현까지” 인공지능 기반 『모두의 한국어』 콘텐츠 대폭 확대",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281329",
+          "date": "2026-05-20",
+          "score": 23
+        },
+        {
+          "title": "누구나 쉽고 편리하게 한국어를 배워요! 「모두의 한국어」 전면 개방",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291814",
+          "date": "2026-12-22",
+          "score": 18
         }
       ]
     },
@@ -685,33 +739,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=289718",
           "date": "2026-11-18",
           "score": 10
-        }
-      ]
-    },
-    {
-      "phrase": "고등교육법시행령",
-      "count": 3,
-      "first": "2026-07-14",
-      "last": "2026-11-17",
-      "max_score": 22,
-      "items": [
-        {
-          "title": "「고등교육법 시행령」 및 「지방대육성법 시행령」 일부개정령안 국무회의 통과",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284233",
-          "date": "2026-07-14",
-          "score": 22
-        },
-        {
-          "title": "「고등교육법 시행령」 및 「대학 등록금에 관한 규칙」 입법예고",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288576",
-          "date": "2026-10-27",
-          "score": 0
-        },
-        {
-          "title": "「고등교육기관의 평가·인증 등에 관한 규정」 및 「고등교육법 시행령」 일부개정령안 국무회의 통과",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=289686",
-          "date": "2026-11-17",
-          "score": 0
         }
       ]
     },
@@ -1459,27 +1486,6 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285299",
           "date": "2026-08-11",
           "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "농업·농촌2045전략",
-      "count": 2,
-      "first": "2026-06-24",
-      "last": "2026-08-03",
-      "max_score": 18,
-      "items": [
-        {
-          "title": "농식품부, 20년 뒤 미래 청사진 그린다...「농업·농촌 2045전략」 수립 착수",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283188",
-          "date": "2026-06-24",
-          "score": 18
-        },
-        {
-          "title": "「농업·농촌 2045전략」 수립을 위한 국민제안 공모전 접수 시작",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284994",
-          "date": "2026-08-03",
-          "score": 15
         }
       ]
     }
