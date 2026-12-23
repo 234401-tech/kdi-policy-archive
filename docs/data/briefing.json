@@ -1,27 +1,38 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:59:18.133176+09:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:26:55.500645+09:00",
   "window_hours": 24,
   "item_count": 101,
   "model": "rule-based",
   "bullets": [
-    "한일 간 자원안보·공급망 강화 협력 본격화 (관련: AI, 소부장)",
-    "2026년 하반기 육상풍력 경쟁입찰 공고 (관련: 소부장, 에너지)",
-    "국민성장펀드가 K-바이오 산업의 글로벌 도약을 뒷받침하겠습니다. (관련: 바이오, 지원제도)"
+    "에너지저장장치 생산부터 운영까지 민관이 함께 보안 위협에 대비한다 (관련: 이차전지, AI, 에너지)",
+    "특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다 (관련: 이차전지, AI, 바이오)",
+    "민관 뜻 모아 해상풍력 경쟁력 높인다… 정책제언 보고회 개최 (관련: 소부장, 에너지)"
   ],
   "top": [
     {
-      "title": "한일 간 자원안보·공급망 강화 협력 본격화",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291677",
-      "score": 41,
+      "title": "에너지저장장치 생산부터 운영까지 민관이 함께 보안 위협에 대비한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291838",
+      "score": 60,
       "reasons": [
+        "이차전지",
         "AI",
-        "소부장"
+        "에너지"
       ]
     },
     {
-      "title": "2026년 하반기 육상풍력 경쟁입찰 공고",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291747",
+      "title": "특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291794",
+      "score": 58,
+      "reasons": [
+        "이차전지",
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "민관 뜻 모아 해상풍력 경쟁력 높인다… 정책제언 보고회 개최",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291804",
       "score": 35,
       "reasons": [
         "소부장",
@@ -29,17 +40,8 @@
       ]
     },
     {
-      "title": "국민성장펀드가 K-바이오 산업의 글로벌 도약을 뒷받침하겠습니다.",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291768",
-      "score": 35,
-      "reasons": [
-        "바이오",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291740",
+      "title": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291798",
       "score": 33,
       "reasons": [
         "AI",
@@ -47,12 +49,12 @@
       ]
     },
     {
-      "title": "전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291727",
-      "score": 33,
+      "title": "고용복지+센터, 사람과 산업을 잇고일자리 기회를 넓힌다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291784",
+      "score": 30,
       "reasons": [
         "AI",
-        "지원제도"
+        "에너지"
       ]
     }
   ]
