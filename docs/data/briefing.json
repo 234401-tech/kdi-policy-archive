@@ -1,60 +1,59 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:26:55.500645+09:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:31:04.132118+09:00",
   "window_hours": 24,
-  "item_count": 101,
+  "item_count": 82,
   "model": "rule-based",
   "bullets": [
-    "에너지저장장치 생산부터 운영까지 민관이 함께 보안 위협에 대비한다 (관련: 이차전지, AI, 에너지)",
-    "특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다 (관련: 이차전지, AI, 바이오)",
-    "민관 뜻 모아 해상풍력 경쟁력 높인다… 정책제언 보고회 개최 (관련: 소부장, 에너지)"
+    "노후 산업단지 재생사업 신규 대상지 3곳 선정 (관련: 경북, 에너지, 지원제도)",
+    "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 (관련: AI, 바이오)",
+    "AI 기반으로 연구 전주기를 지원하는 “과학 AI-Lab” 첫 선 보인다 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "에너지저장장치 생산부터 운영까지 민관이 함께 보안 위협에 대비한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291838",
-      "score": 60,
+      "title": "노후 산업단지 재생사업 신규 대상지 3곳 선정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291978",
+      "score": 44,
       "reasons": [
-        "이차전지",
-        "AI",
-        "에너지"
+        "경북",
+        "에너지",
+        "지원제도"
       ]
     },
     {
-      "title": "특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291794",
-      "score": 58,
+      "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291907",
+      "score": 43,
       "reasons": [
-        "이차전지",
         "AI",
         "바이오"
       ]
     },
     {
-      "title": "민관 뜻 모아 해상풍력 경쟁력 높인다… 정책제언 보고회 개최",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291804",
-      "score": 35,
+      "title": "AI 기반으로 연구 전주기를 지원하는 “과학 AI-Lab” 첫 선 보인다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291972",
+      "score": 38,
       "reasons": [
-        "소부장",
-        "에너지"
+        "AI",
+        "바이오"
       ]
     },
     {
-      "title": "국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291798",
+      "title": "K-글로벌 물류강국으로의 도약 「제6차 국가물류기본계획」 확정·고시",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291973",
+      "score": 36,
+      "reasons": [
+        "AI",
+        "소부장"
+      ]
+    },
+    {
+      "title": "인공지능 대전환기, 생존의 길 정부와 학계가 함께 모색",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291935",
       "score": 33,
       "reasons": [
         "AI",
         "지원제도"
-      ]
-    },
-    {
-      "title": "고용복지+센터, 사람과 산업을 잇고일자리 기회를 넓힌다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291784",
-      "score": 30,
-      "reasons": [
-        "AI",
-        "에너지"
       ]
     }
   ]
