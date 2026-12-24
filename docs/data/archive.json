@@ -1,7 +1,7 @@
 {
   "source": "https://eiec.kdi.re.kr/policy/rss.do?rss_type=material",
-  "last_updated": "2026-12-24T16:14:57.913139+09:00",
-  "total_count": 10292,
+  "last_updated": "2026-12-25T00:35:48.948496+09:00",
+  "total_count": 10293,
   "items": [
     {
       "id": "673085054f1f340286e338a34bceaa69",
@@ -172325,6 +172325,25 @@
       "pt_score": 0,
       "pt_reasons": [],
       "muted": true,
+      "pt_ver": 1
+    },
+    {
+      "id": "160ac1f1d1a631e4bd961f751acaa979",
+      "title": "유료방송 산업, 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291990",
+      "description": "방송미디어통신위원회는 ’26.12.23.(수) 전체회의를 열고 ‘유료방송미디어 경쟁력 강화 방안’을 발표했다.\n\n- 개인정보 보호를 전제로 시청데이터 수집·처리 기준을 표준화하고, 방송영상자료를 활용해 2030년까지 누적 10만 시간의 AI 학습용 데이터를 확보함.\n\n- 지역채널을 통한 상품 소개·판매방송의 제도화를 도입하고, 중소 PP의 콘텐츠 제작지원에 관한 세부사항을 마련함.\n\n- 이용약관에 대한 사전규제를 완화하고, SO와 IPTV에 각각 적용되는 시장점유율 규제를 폐지함.\n\n- 방송미디어통신위원회는 2027년부터 관련 법령 및 가이드라인 개정 등 후속조치를 추진하고, 추가 논의가 필요한 과제는 이해관계자와 전문가가 참여하는 협의체를 통해 공론화를 거쳐 단계적으로 추진할 계획임.\n\n<별첨> 유료방송미디어 경쟁력 강화 방안",
+      "pub_date": "",
+      "author": "",
+      "original_category": "",
+      "collected_at": "2026-12-25T00:35:48.944679+09:00",
+      "matched_categories": [
+        "AI"
+      ],
+      "pt_score": 23,
+      "pt_reasons": [
+        "AI"
+      ],
+      "muted": false,
       "pt_ver": 1
     }
   ]
