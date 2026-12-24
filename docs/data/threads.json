@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:07:34.715711",
+  "generated_at": "2026-12-24T07:15:05.608226",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -19,6 +19,27 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286480",
           "date": "2026-09-08",
           "score": 65
+        }
+      ]
+    },
+    {
+      "phrase": "방송법",
+      "count": 2,
+      "first": "2026-05-15",
+      "last": "2026-12-24",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "와이티엔·연합뉴스티브이, 사장추천위원회 관련 「방송법」 위반으로 시정명령",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=281127",
+          "date": "2026-05-15",
+          "score": 0
+        },
+        {
+          "title": "편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한 행정처분",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=291995",
+          "date": "2026-12-24",
+          "score": 0
         }
       ]
     },
@@ -1464,33 +1485,6 @@
           "title": "「2026년 을지연습」 관세청, ‘비상상황 대응역량 강화 훈련’ 실시",
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285604",
           "date": "2026-08-21",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "올해의상생기업대상",
-      "count": 3,
-      "first": "2026-05-12",
-      "last": "2026-08-19",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "국민이 추천하고 선정하는 「올해의 상생기업 대상」 후보자 접수 시작!",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=280848",
-          "date": "2026-05-12",
-          "score": 0
-        },
-        {
-          "title": "국민이 직접 뽑는 「올해의 상생기업대상」, 8월 5일부터 13일까지 국민투표 시작!",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285072",
-          "date": "2026-08-04",
-          "score": 0
-        },
-        {
-          "title": "「올해의 상생기업대상」국민투표에 1만 4천여 명 참여",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285547",
-          "date": "2026-08-19",
           "score": 0
         }
       ]
