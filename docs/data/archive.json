@@ -1,7 +1,7 @@
 {
   "source": "https://eiec.kdi.re.kr/policy/rss.do?rss_type=material",
-  "last_updated": "2026-12-29T17:01:08.035402+09:00",
-  "total_count": 10485,
+  "last_updated": "2026-12-30T01:24:35.131302+09:00",
+  "total_count": 10487,
   "items": [
     {
       "id": "673085054f1f340286e338a34bceaa69",
@@ -175473,6 +175473,40 @@
       "matched_categories": [],
       "pt_score": 0,
       "pt_reasons": [],
+      "muted": false,
+      "pt_ver": 1
+    },
+    {
+      "id": "872dae2b7a9b931bac8e8071904eb17c",
+      "title": "숨은 환급금부터 연말정산 혜택까지 행안부, 새해알뜰혜택서비스 3선 소개",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292209",
+      "description": "행정안전부는 ’26.12.29.(화) 새해알뜰혜택서비스 3선을 소개했다.\n\n- 국세청의 ‘국세 미수령 환급금 조회 서비스’를 이용하면 홈택스뿐만 아니라 평소 쓰는 은행 앱 등에서도 숨은 환급금을 파악할 수 있음.\n\n- 국세청은 공제·감면 가능성이 높은 근로자 82만 7천 명에게 맞춤형 문자를 발송했으며, ‘연말정산 간소화 서비스’에 총 46종의 공제 자료가 새롭게 추가될 예정임.\n\n- 정부24 ‘혜택알리미’의 자동 신청 기능을 시범 운영하고 있으며, 사전에 동의한 이용자가 지원 요건을 갖추면 신청까지 한 번에 처리함.\n\n- 행정안전부는 시범 운영 기간의 신청·처리 현황과 이용자 편의성을 점검하고, 그 결과를 바탕으로 자동 신청 대상 혜택을 단계적으로 확대할 계획임.",
+      "pub_date": "",
+      "author": "",
+      "original_category": "",
+      "collected_at": "2026-12-30T01:24:35.130259+09:00",
+      "matched_categories": [],
+      "pt_score": 0,
+      "pt_reasons": [],
+      "muted": false,
+      "pt_ver": 1
+    },
+    {
+      "id": "ce3ffc51999560e1275330457e1e0ed1",
+      "title": "공정위, 「AI 서비스 시장과 경쟁」 정책보고서 발간",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292211",
+      "description": "공정거래위원회는 ’26.12.29.(화) 국내 AI 서비스 시장의 경쟁상황·구조와 주요 경쟁 및 소비자 이슈를 종합적으로 분석한 「AI 서비스 시장과 경쟁(AI Downstream Market and Competition)」 정책보고서를 발간한다.\n\n- 국내외 AI 서비스 사업자 대상 실태조사와 소비자 설문조사 및 소비자 선택 실험 결과 등을 바탕으로 AI 서비스 시장의 경쟁상황을 분석하고 경쟁 촉진과 소비자 권익 보호를 위한 정책방향을 모색함.\n\n- AI 서비스 선탑재 및 운영체제(OS) 접근권한 문제, AI 서비스 전환비용에 따른 고착화, 자사·제휴 상품 우대, 알고리즘 담합 등 경쟁제한 우려와 광고성 추천, 데이터 수집·학습에 대한 이용자 동의, 불리한 이용약관 및 해지·환불 조건 등 소비자 권익 저해 우려를 분석함.\n\n- 공정거래위원회는 AI 기술의 발전과 시장구조의 변화를 면밀히 살펴보면서, 다양한 사업자가 공정하게 경쟁하고 혁신의 성과가 소비자에게 폭넓게 돌아가는 AI 생태계 조성을 위한 정책방향을 지속적으로 모색할 계획임.\n\n<붙임>\n1. 「AI 서비스 시장과 경쟁(AI Downstream Market and Competition)」 주요내용\n2. 「AI 서비스 시장과 경쟁(AI Downstream Market and Competition)」 발간사\n\n<별첨> 「AI 서비스 시장과 경쟁(AI Downstream Market and Competition)」 전문",
+      "pub_date": "",
+      "author": "",
+      "original_category": "",
+      "collected_at": "2026-12-30T01:24:35.130293+09:00",
+      "matched_categories": [
+        "AI"
+      ],
+      "pt_score": 23,
+      "pt_reasons": [
+        "AI"
+      ],
       "muted": false,
       "pt_ver": 1
     }
