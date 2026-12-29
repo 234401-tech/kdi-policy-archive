@@ -1,9 +1,60 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T11:59:45.273690+09:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:45:42.297322+09:00",
   "window_hours": 24,
-  "item_count": 0,
+  "item_count": 99,
   "model": "rule-based",
-  "bullets": [],
-  "top": []
+  "bullets": [
+    "글로벌 공급망 안정을 위해 우수재활용인증(GR) 신규품목 확대 (관련: 이차전지, 소부장)",
+    "「지역활성화 투자 펀드」 제13호 프로젝트 선정 (관련: AI, 지원제도, 지방우대)",
+    "해수부, 안전한 수산물 생산·공급을 위한 2027년도 생산단계 수산물 안전성조사 계획 마련 (관련: 철강, AI)"
+  ],
+  "top": [
+    {
+      "title": "글로벌 공급망 안정을 위해 우수재활용인증(GR) 신규품목 확대",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292079",
+      "score": 48,
+      "reasons": [
+        "이차전지",
+        "소부장"
+      ]
+    },
+    {
+      "title": "「지역활성화 투자 펀드」 제13호 프로젝트 선정",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292101",
+      "score": 46,
+      "reasons": [
+        "AI",
+        "지원제도",
+        "지방우대"
+      ]
+    },
+    {
+      "title": "해수부, 안전한 수산물 생산·공급을 위한 2027년도 생산단계 수산물 안전성조사 계획 마련",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292088",
+      "score": 40,
+      "reasons": [
+        "철강",
+        "AI"
+      ]
+    },
+    {
+      "title": "해양수산부, 인공지능(AI)으로 해양 사고 예방에 나선다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292078",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "2026년 국민취업지원제도 우수사례집 발간",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292086",
+      "score": 28,
+      "reasons": [
+        "AI",
+        "지원제도"
+      ]
+    }
+  ]
 }
