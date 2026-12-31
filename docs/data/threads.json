@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:57:55.661240",
+  "generated_at": "2026-12-31T07:50:00.452817",
   "threads": [
     {
       "phrase": "지역활성화투자펀드",
@@ -25,6 +25,63 @@
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292101",
           "date": "2026-12-28",
           "score": 46
+        }
+      ]
+    },
+    {
+      "phrase": "물가상황점검회의",
+      "count": 8,
+      "first": "2026-06-02",
+      "last": "2026-12-31",
+      "max_score": 0,
+      "items": [
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282093",
+          "date": "2026-06-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283688",
+          "date": "2026-07-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285050",
+          "date": "2026-08-04",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286191",
+          "date": "2026-09-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287745",
+          "date": "2026-10-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288967",
+          "date": "2026-11-03",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290590",
+          "date": "2026-12-02",
+          "score": 0
+        },
+        {
+          "title": "한국은행, 「물가 상황 점검회의」 개최",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292390",
+          "date": "2026-12-31",
+          "score": 0
         }
       ]
     },
@@ -612,57 +669,6 @@
           "title": "「FSS 어린이 금융스쿨」8기 참가자를 모집합니다.",
           "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290762",
           "date": "2026-12-04",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "phrase": "물가상황점검회의",
-      "count": 7,
-      "first": "2026-06-02",
-      "last": "2026-12-02",
-      "max_score": 0,
-      "items": [
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=282093",
-          "date": "2026-06-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283688",
-          "date": "2026-07-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=285050",
-          "date": "2026-08-04",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=286191",
-          "date": "2026-09-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=287745",
-          "date": "2026-10-02",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288967",
-          "date": "2026-11-03",
-          "score": 0
-        },
-        {
-          "title": "한국은행, 「물가 상황 점검회의」 개최",
-          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=290590",
-          "date": "2026-12-02",
           "score": 0
         }
       ]
