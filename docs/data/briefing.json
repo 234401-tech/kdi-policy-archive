@@ -1,59 +1,60 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:34:53.920942+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:45:12.302353+09:00",
   "window_hours": 24,
-  "item_count": 102,
+  "item_count": 86,
   "model": "rule-based",
   "bullets": [
-    "인공지능(AI) 시대, 정부와 기업이 함께 청년 일자리 길을 열다 (관련: 경북, AI)",
-    "중기부, 기업 보유 데이터 활용을 통해 AI 서비스 사업화 및 데이터 자산화 지원 (관련: AI, 지원제도, 지방우대)",
-    "국민에게 더 가까이, 일상은 더 편리하게 대국민 체감형 서비스 선정 (관련: 수소, AI)"
+    "반려동물 양육 가구 30% 시대, 그린바이오에서 질병 예방·치료의 해법 찾는다 (관련: 포항, 경북, 바이오)",
+    "직류전력 활용 건물, 지속가능항공유 원재료 수입요건 간소화 등 규제샌드박스 승인 (관련: AI, 바이오, 에너지)",
+    "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다. (관련: AI, 지원제도)"
   ],
   "top": [
     {
-      "title": "인공지능(AI) 시대, 정부와 기업이 함께 청년 일자리 길을 열다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292268",
+      "title": "반려동물 양육 가구 30% 시대, 그린바이오에서 질병 예방·치료의 해법 찾는다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292343",
+      "score": 87,
+      "reasons": [
+        "포항",
+        "경북",
+        "바이오"
+      ]
+    },
+    {
+      "title": "직류전력 활용 건물, 지속가능항공유 원재료 수입요건 간소화 등 규제샌드박스 승인",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292325",
       "score": 45,
       "reasons": [
-        "경북",
-        "AI"
-      ]
-    },
-    {
-      "title": "중기부, 기업 보유 데이터 활용을 통해 AI 서비스 사업화 및 데이터 자산화 지원",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292199",
-      "score": 41,
-      "reasons": [
         "AI",
-        "지원제도",
-        "지방우대"
+        "바이오",
+        "에너지"
       ]
     },
     {
-      "title": "국민에게 더 가까이, 일상은 더 편리하게 대국민 체감형 서비스 선정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292254",
+      "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다.",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292304",
       "score": 38,
       "reasons": [
-        "수소",
-        "AI"
-      ]
-    },
-    {
-      "title": "중견기업의 글로벌 도약 이끌 10대 초격차 기술 확정",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292200",
-      "score": 36,
-      "reasons": [
         "AI",
-        "소부장"
+        "지원제도"
       ]
     },
     {
-      "title": "한국과학기술원-제주대 공동대학원 출범, 4대 과기원과 제주도가 과학기술 핵심인재 양성 위해 손잡는다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292231",
+      "title": "한국형 녹색 대전환(K-GX) 첫 현장 시동… 광명에서 녹색배달 시작한다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292321",
+      "score": 35,
+      "reasons": [
+        "이차전지",
+        "지원제도"
+      ]
+    },
+    {
+      "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, ‘대체불가 대한민국’ 실현에 속도",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292365",
       "score": 33,
       "reasons": [
         "AI",
-        "바이오"
+        "지원제도"
       ]
     }
   ]
