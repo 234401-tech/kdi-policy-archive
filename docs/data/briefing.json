@@ -1,60 +1,58 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:45:12.302353+09:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:52:46.576222+09:00",
   "window_hours": 24,
-  "item_count": 86,
+  "item_count": 56,
   "model": "rule-based",
   "bullets": [
-    "반려동물 양육 가구 30% 시대, 그린바이오에서 질병 예방·치료의 해법 찾는다 (관련: 포항, 경북, 바이오)",
-    "직류전력 활용 건물, 지속가능항공유 원재료 수입요건 간소화 등 규제샌드박스 승인 (관련: AI, 바이오, 에너지)",
-    "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다. (관련: AI, 지원제도)"
+    "산업통상부, 2026년을 빛낸 우수성과 적극 보상 (관련: AI, 소부장, 에너지)",
+    "신약 개발 초기 연구부터 글로벌 임상 3상까지 전주기 지원, ‘1조 원 메가펀드‘ 조성 가시화 (관련: 바이오, 지원제도)",
+    "2027년 보건복지부 장관 신년사 (관련: AI, 바이오)"
   ],
   "top": [
     {
-      "title": "반려동물 양육 가구 30% 시대, 그린바이오에서 질병 예방·치료의 해법 찾는다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292343",
-      "score": 87,
-      "reasons": [
-        "포항",
-        "경북",
-        "바이오"
-      ]
-    },
-    {
-      "title": "직류전력 활용 건물, 지속가능항공유 원재료 수입요건 간소화 등 규제샌드박스 승인",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292325",
-      "score": 45,
+      "title": "산업통상부, 2026년을 빛낸 우수성과 적극 보상",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292384",
+      "score": 48,
       "reasons": [
         "AI",
-        "바이오",
+        "소부장",
         "에너지"
       ]
     },
     {
-      "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다.",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292304",
-      "score": 38,
-      "reasons": [
-        "AI",
-        "지원제도"
-      ]
-    },
-    {
-      "title": "한국형 녹색 대전환(K-GX) 첫 현장 시동… 광명에서 녹색배달 시작한다",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292321",
+      "title": "신약 개발 초기 연구부터 글로벌 임상 3상까지 전주기 지원, ‘1조 원 메가펀드‘ 조성 가시화",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292402",
       "score": 35,
       "reasons": [
-        "이차전지",
+        "바이오",
         "지원제도"
       ]
     },
     {
-      "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, ‘대체불가 대한민국’ 실현에 속도",
-      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292365",
+      "title": "2027년 보건복지부 장관 신년사",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292429",
+      "score": 33,
+      "reasons": [
+        "AI",
+        "바이오"
+      ]
+    },
+    {
+      "title": "전 산업단지의 M.AX 확산을 위해 정부·기관·대학이 함께 뛴다",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292381",
       "score": 33,
       "reasons": [
         "AI",
         "지원제도"
+      ]
+    },
+    {
+      "title": "‘목표 직업까지 2년, 지금 이 훈련 수강하세요’, 인공지능(AI) 경력 내비게이션 ‘고용24 잡케어+’ 개시",
+      "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=292385",
+      "score": 23,
+      "reasons": [
+        "AI"
       ]
     }
   ]
